@@ -1,0 +1,30 @@
+network-monitor-pro/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── core/
+│   ├── __init__.py
+│   ├── network_stats.py
+│   ├── device_scanner.py
+│   ├── ping_monitor.py
+│   └── alert_manager.py
+│
+├── ui/
+│   ├── __init__.py
+│   ├── dashboard.py
+│   ├── devices.py
+│   ├── security.py
+│   └── reports.py
+│
+├── data/
+│   ├── known_devices.json
+│   └── logs.csv
+│
+├── assets/
+│   └── screenshots/
+│
+└── reports/
+    └── network_report.csv
